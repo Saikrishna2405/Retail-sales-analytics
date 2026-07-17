@@ -1,0 +1,7 @@
+✓ Dataset
+✓ Data Cleaning
+✓ EDA
+✓ SQL Scripts
+✓ Power BI Dashboard
+✓ Business Report
+✓ Presentation

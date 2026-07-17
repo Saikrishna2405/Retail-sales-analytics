@@ -1,0 +1,1 @@
+350 fictional retail records for SQL, Python, Power BI.

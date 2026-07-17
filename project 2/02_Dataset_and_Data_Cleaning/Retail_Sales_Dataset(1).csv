@@ -1,0 +1,351 @@
+Order_ID,Order_Date,Customer_Name,City,Region,Category,Product,Quantity,Unit_Price,Discount,Sales,Profit,Payment_Mode,Salesperson
+ORD0001,2025-04-03,Customer_71,Chennai,South,Furniture,Bookshelf,4,790,0.1,2844.0,401.53,Card,Kiran
+ORD0002,2025-03-15,Customer_71,Delhi,North,Office Supplies,Printer Paper,8,485,0.2,3104.0,928.94,UPI,Neha
+ORD0003,2025-04-20,Customer_115,Kolkata,East,Furniture,Chair,8,4073,0.0,32584.0,8019.08,Net Banking,Amit
+ORD0004,2025-06-07,Customer_77,Chennai,South,Electronics,Headphones,5,1219,0.05,5790.25,999.08,Net Banking,Neha
+ORD0005,2025-05-25,Customer_47,Bengaluru,South,Electronics,Headphones,1,1617,0.15,1374.45,313.08,UPI,Kiran
+ORD0006,2025-03-21,Customer_50,Bengaluru,South,Furniture,Chair,4,3667,0.1,13201.2,1158.48,Net Banking,Rahul
+ORD0007,2025-04-09,Customer_115,Bengaluru,South,Electronics,Keyboard,1,378,0.05,359.1,99.53,Cash,Priya
+ORD0008,2025-06-09,Customer_15,Bengaluru,South,Office Supplies,Pen Pack,3,1332,0.1,3596.4,863.97,Net Banking,Rahul
+ORD0009,2025-01-02,Customer_18,Hyderabad,South,Furniture,Bookshelf,4,1549,0.2,4956.8,1351.51,Cash,Neha
+ORD0010,2025-04-04,Customer_81,Delhi,North,Office Supplies,Pen Pack,7,2041,0.1,12858.3,2428.35,Cash,Rahul
+ORD0011,2025-02-17,Customer_107,Bengaluru,South,Furniture,Desk,3,4334,0.05,12351.9,2791.54,Cash,Kiran
+ORD0012,2025-01-15,Customer_93,Mumbai,West,Office Supplies,Printer Paper,6,687,0.1,3709.8,981.73,UPI,Priya
+ORD0013,2025-06-04,Customer_39,Bengaluru,South,Furniture,Bookshelf,5,357,0.1,1606.5,473.5,Net Banking,Amit
+ORD0014,2025-06-09,Customer_69,Bengaluru,South,Electronics,Mouse,3,3305,0.05,9419.25,890.22,Card,Neha
+ORD0015,2025-04-27,Customer_113,Chennai,South,Office Supplies,Printer Paper,5,2698,0.2,10792.0,915.2,Card,Neha
+ORD0016,2025-03-11,Customer_60,Kolkata,East,Office Supplies,Pen Pack,6,1901,0.05,10835.7,2070.14,Net Banking,Rahul
+ORD0017,2025-06-12,Customer_32,Bengaluru,South,Electronics,Mouse,6,2457,0.2,11793.6,1933.24,Card,Priya
+ORD0018,2025-06-24,Customer_49,Mumbai,West,Electronics,Monitor,8,4991,0.2,31942.4,3860.73,Net Banking,Rahul
+ORD0019,2025-01-19,Customer_14,Delhi,North,Office Supplies,Pen Pack,6,1564,0.15,7976.4,2136.95,Cash,Kiran
+ORD0020,2025-03-24,Customer_84,Delhi,North,Office Supplies,Printer Paper,5,4141,0.15,17599.25,1873.34,UPI,Rahul
+ORD0021,2025-03-12,Customer_89,Bengaluru,South,Furniture,Chair,3,907,0.0,2721.0,631.15,UPI,Rahul
+ORD0022,2025-03-10,Customer_15,Bengaluru,South,Office Supplies,Pen Pack,8,1265,0.05,9614.0,1011.81,Net Banking,Rahul
+ORD0023,2025-05-23,Customer_9,Bengaluru,South,Furniture,Chair,4,4381,0.05,16647.8,3032.1,Cash,Neha
+ORD0024,2025-05-06,Customer_8,Hyderabad,South,Furniture,Chair,2,1104,0.15,1876.8,560.89,Net Banking,Kiran
+ORD0025,2025-05-30,Customer_88,Bengaluru,South,Furniture,Chair,1,3506,0.1,3155.4,577.1,Card,Neha
+ORD0026,2025-01-28,Customer_53,Kolkata,East,Furniture,Bookshelf,5,3800,0.1,17100.0,3095.61,Card,Neha
+ORD0027,2025-06-27,Customer_68,Hyderabad,South,Electronics,Mouse,8,3106,0.2,19878.4,5864.12,Card,Neha
+ORD0028,2025-02-06,Customer_26,Kolkata,East,Electronics,Mouse,2,3460,0.2,5536.0,759.08,Card,Rahul
+ORD0029,2025-02-08,Customer_83,Kolkata,East,Furniture,Bookshelf,3,4796,0.1,12949.2,2605.5,Card,Neha
+ORD0030,2025-01-12,Customer_8,Kolkata,East,Office Supplies,Printer Paper,6,2068,0.1,11167.2,3237.15,Net Banking,Kiran
+ORD0031,2025-02-10,Customer_99,Delhi,North,Electronics,Keyboard,8,4118,0.0,32944.0,7119.04,Cash,Kiran
+ORD0032,2025-03-01,Customer_109,Mumbai,West,Furniture,Desk,4,1467,0.05,5574.6,1283.87,Card,Rahul
+ORD0033,2025-02-11,Customer_11,Delhi,North,Furniture,Chair,2,707,0.2,1131.2,260.58,Net Banking,Kiran
+ORD0034,2025-02-14,Customer_111,Mumbai,West,Electronics,Monitor,1,2352,0.1,2116.8,302.77,Net Banking,Amit
+ORD0035,2025-04-06,Customer_61,Delhi,North,Office Supplies,Pen Pack,1,435,0.2,348.0,86.36,UPI,Kiran
+ORD0036,2025-03-08,Customer_95,Delhi,North,Electronics,Headphones,8,2207,0.05,16773.2,3786.05,Net Banking,Rahul
+ORD0037,2025-02-06,Customer_73,Kolkata,East,Office Supplies,Pen Pack,3,3722,0.2,8932.8,1673.31,UPI,Rahul
+ORD0038,2025-02-04,Customer_41,Kolkata,East,Electronics,Monitor,6,212,0.15,1081.2,213.55,Card,Kiran
+ORD0039,2025-01-11,Customer_103,Chennai,South,Office Supplies,Printer Paper,6,4941,0.05,28163.7,4456.35,Card,Amit
+ORD0040,2025-02-21,Customer_44,Mumbai,West,Electronics,Monitor,7,4184,0.0,29288.0,7930.71,Cash,Amit
+ORD0041,2025-01-22,Customer_84,Mumbai,West,Electronics,Monitor,7,707,0.2,3959.2,449.16,Cash,Rahul
+ORD0042,2025-01-09,Customer_36,Chennai,South,Electronics,Headphones,6,4352,0.2,20889.6,5552.78,UPI,Kiran
+ORD0043,2025-04-11,Customer_35,Mumbai,West,Electronics,Headphones,4,1455,0.1,5238.0,892.28,Net Banking,Rahul
+ORD0044,2025-02-22,Customer_73,Hyderabad,South,Furniture,Bookshelf,6,4084,0.1,22053.6,5984.49,Cash,Rahul
+ORD0045,2025-06-19,Customer_39,Chennai,South,Office Supplies,Printer Paper,2,1883,0.1,3389.4,614.0,Card,Neha
+ORD0046,2025-05-04,Customer_25,Bengaluru,South,Office Supplies,Printer Paper,6,2741,0.15,13979.1,3313.0,Card,Rahul
+ORD0047,2025-02-20,Customer_29,Delhi,North,Furniture,Bookshelf,4,4735,0.15,16099.0,4049.25,UPI,Priya
+ORD0048,2025-02-26,Customer_28,Chennai,South,Furniture,Chair,8,4142,0.2,26508.8,4362.38,Net Banking,Neha
+ORD0049,2025-04-07,Customer_81,Mumbai,West,Electronics,Headphones,1,3597,0.2,2877.6,351.08,Net Banking,Amit
+ORD0050,2025-05-09,Customer_105,Delhi,North,Office Supplies,Printer Paper,7,472,0.15,2808.4,674.23,Cash,Kiran
+ORD0051,2025-04-08,Customer_43,Hyderabad,South,Furniture,Chair,1,3830,0.05,3638.5,851.56,Card,Amit
+ORD0052,2025-01-27,Customer_15,Bengaluru,South,Furniture,Desk,8,2489,0.2,15929.6,1374.26,Cash,Kiran
+ORD0053,2025-03-19,Customer_31,Chennai,South,Office Supplies,Notebook,4,3892,0.1,14011.2,1642.54,Card,Priya
+ORD0054,2025-06-22,Customer_53,Kolkata,East,Office Supplies,Pen Pack,2,4105,0.0,8210.0,1829.6,Card,Priya
+ORD0055,2025-02-05,Customer_96,Kolkata,East,Furniture,Desk,1,4569,0.0,4569.0,865.79,UPI,Amit
+ORD0056,2025-04-24,Customer_92,Kolkata,East,Electronics,Mouse,3,819,0.2,1965.6,501.66,UPI,Rahul
+ORD0057,2025-01-28,Customer_116,Bengaluru,South,Furniture,Desk,1,2298,0.15,1953.3,223.35,Card,Priya
+ORD0058,2025-06-17,Customer_108,Mumbai,West,Furniture,Desk,3,3274,0.05,9330.9,861.23,Cash,Priya
+ORD0059,2025-01-26,Customer_111,Mumbai,West,Office Supplies,Notebook,8,1278,0.05,9712.8,2334.06,Card,Kiran
+ORD0060,2025-05-20,Customer_27,Mumbai,West,Electronics,Headphones,3,4863,0.05,13859.55,1590.53,Cash,Priya
+ORD0061,2025-04-26,Customer_5,Bengaluru,South,Electronics,Mouse,2,767,0.1,1380.6,407.51,Card,Amit
+ORD0062,2025-04-03,Customer_90,Delhi,North,Electronics,Keyboard,8,4293,0.0,34344.0,5272.82,UPI,Priya
+ORD0063,2025-04-17,Customer_57,Bengaluru,South,Office Supplies,Notebook,5,940,0.1,4230.0,971.11,UPI,Priya
+ORD0064,2025-02-06,Customer_32,Chennai,South,Office Supplies,Printer Paper,3,3958,0.1,10686.6,2012.64,Cash,Priya
+ORD0065,2025-01-29,Customer_94,Hyderabad,South,Electronics,Keyboard,4,3686,0.0,14744.0,2509.73,UPI,Neha
+ORD0066,2025-02-02,Customer_87,Kolkata,East,Office Supplies,Printer Paper,7,1092,0.15,6497.4,1502.38,Card,Priya
+ORD0067,2025-02-27,Customer_94,Chennai,South,Office Supplies,Printer Paper,8,992,0.15,6745.6,1291.73,Cash,Rahul
+ORD0068,2025-01-31,Customer_108,Kolkata,East,Furniture,Chair,8,4106,0.05,31205.6,7801.42,Cash,Priya
+ORD0069,2025-02-19,Customer_65,Delhi,North,Office Supplies,Notebook,3,189,0.05,538.65,48.22,Card,Amit
+ORD0070,2025-02-19,Customer_75,Bengaluru,South,Furniture,Bookshelf,5,2113,0.05,10036.75,1919.46,Card,Kiran
+ORD0071,2025-02-25,Customer_99,Bengaluru,South,Furniture,Desk,3,2339,0.05,6666.15,1717.29,Net Banking,Amit
+ORD0072,2025-02-25,Customer_53,Mumbai,West,Office Supplies,Printer Paper,3,1029,0.05,2932.65,784.94,Cash,Amit
+ORD0073,2025-06-02,Customer_79,Delhi,North,Office Supplies,Pen Pack,4,2772,0.05,10533.6,2010.23,UPI,Priya
+ORD0074,2025-04-30,Customer_14,Delhi,North,Electronics,Mouse,5,4258,0.2,17032.0,3744.57,Cash,Priya
+ORD0075,2025-05-11,Customer_3,Kolkata,East,Electronics,Headphones,2,1237,0.1,2226.6,490.08,Card,Rahul
+ORD0076,2025-04-29,Customer_4,Mumbai,West,Office Supplies,Notebook,7,4556,0.0,31892.0,4622.28,Card,Rahul
+ORD0077,2025-03-17,Customer_74,Bengaluru,South,Electronics,Keyboard,5,3580,0.0,17900.0,3720.64,Card,Rahul
+ORD0078,2025-04-06,Customer_6,Chennai,South,Electronics,Headphones,3,991,0.15,2527.05,420.35,UPI,Rahul
+ORD0079,2025-05-28,Customer_10,Delhi,North,Electronics,Headphones,1,1357,0.15,1153.45,163.73,Net Banking,Priya
+ORD0080,2025-02-13,Customer_21,Chennai,South,Furniture,Desk,1,3231,0.05,3069.45,686.08,Card,Neha
+ORD0081,2025-06-14,Customer_81,Chennai,South,Furniture,Chair,7,1949,0.0,13643.0,1539.81,Net Banking,Kiran
+ORD0082,2025-03-31,Customer_67,Mumbai,West,Furniture,Chair,3,2673,0.1,7217.1,1519.2,Card,Kiran
+ORD0083,2025-05-16,Customer_99,Kolkata,East,Furniture,Chair,4,440,0.1,1584.0,311.42,Cash,Rahul
+ORD0084,2025-01-03,Customer_45,Delhi,North,Electronics,Mouse,8,587,0.05,4461.2,1124.68,Card,Amit
+ORD0085,2025-04-08,Customer_32,Chennai,South,Electronics,Keyboard,4,1433,0.15,4872.2,673.58,UPI,Amit
+ORD0086,2025-05-22,Customer_63,Bengaluru,South,Office Supplies,Printer Paper,1,3055,0.2,2444.0,562.38,Net Banking,Amit
+ORD0087,2025-05-09,Customer_89,Bengaluru,South,Electronics,Mouse,4,3244,0.05,12327.2,2242.33,Cash,Rahul
+ORD0088,2025-06-04,Customer_9,Chennai,South,Furniture,Desk,4,1146,0.05,4354.8,1161.56,Cash,Kiran
+ORD0089,2025-05-04,Customer_83,Hyderabad,South,Furniture,Desk,4,4198,0.1,15112.8,2745.68,Card,Rahul
+ORD0090,2025-01-12,Customer_70,Delhi,North,Electronics,Headphones,6,2170,0.1,11718.0,2244.72,Card,Kiran
+ORD0091,2025-02-22,Customer_113,Bengaluru,South,Electronics,Headphones,7,1665,0.2,9324.0,1538.83,UPI,Priya
+ORD0092,2025-05-30,Customer_37,Bengaluru,South,Furniture,Bookshelf,3,3699,0.15,9432.45,1583.02,Cash,Rahul
+ORD0093,2025-04-04,Customer_15,Hyderabad,South,Furniture,Desk,5,2441,0.2,9764.0,2776.2,Cash,Neha
+ORD0094,2025-02-23,Customer_107,Delhi,North,Office Supplies,Notebook,2,225,0.2,360.0,106.59,Cash,Rahul
+ORD0095,2025-04-13,Customer_110,Hyderabad,South,Office Supplies,Notebook,6,813,0.05,4634.1,1217.05,Net Banking,Amit
+ORD0096,2025-04-07,Customer_76,Mumbai,West,Furniture,Desk,4,1472,0.2,4710.4,1187.65,UPI,Kiran
+ORD0097,2025-05-26,Customer_74,Hyderabad,South,Electronics,Keyboard,5,837,0.2,3348.0,742.83,UPI,Amit
+ORD0098,2025-05-02,Customer_26,Bengaluru,South,Office Supplies,Notebook,2,1068,0.2,1708.8,422.8,Net Banking,Neha
+ORD0099,2025-01-02,Customer_57,Delhi,North,Office Supplies,Pen Pack,5,2293,0.2,9172.0,1748.12,Card,Priya
+ORD0100,2025-03-28,Customer_105,Chennai,South,Electronics,Monitor,5,794,0.0,3970.0,1049.35,Card,Neha
+ORD0101,2025-06-14,Customer_14,Hyderabad,South,Electronics,Mouse,1,2596,0.2,2076.8,549.92,Cash,Rahul
+ORD0102,2025-02-24,Customer_78,Mumbai,West,Furniture,Bookshelf,5,1276,0.15,5423.0,496.18,Card,Neha
+ORD0103,2025-04-17,Customer_12,Kolkata,East,Furniture,Desk,8,1095,0.1,7884.0,2044.86,Net Banking,Kiran
+ORD0104,2025-06-02,Customer_39,Bengaluru,South,Office Supplies,Printer Paper,7,4957,0.05,32964.05,4480.33,Net Banking,Priya
+ORD0105,2025-05-01,Customer_85,Delhi,North,Electronics,Headphones,3,2834,0.1,7651.8,879.23,Cash,Amit
+ORD0106,2025-06-01,Customer_5,Bengaluru,South,Office Supplies,Notebook,2,3813,0.2,6100.8,531.36,Cash,Amit
+ORD0107,2025-05-23,Customer_22,Kolkata,East,Furniture,Desk,5,1466,0.1,6597.0,1082.71,Net Banking,Priya
+ORD0108,2025-01-17,Customer_35,Bengaluru,South,Furniture,Bookshelf,7,977,0.0,6839.0,710.12,Cash,Neha
+ORD0109,2025-06-28,Customer_60,Chennai,South,Office Supplies,Notebook,3,1265,0.15,3225.75,853.54,UPI,Kiran
+ORD0110,2025-01-04,Customer_75,Delhi,North,Office Supplies,Pen Pack,5,4345,0.0,21725.0,4578.63,Cash,Amit
+ORD0111,2025-01-25,Customer_7,Delhi,North,Electronics,Monitor,7,154,0.1,970.2,174.34,Card,Neha
+ORD0112,2025-04-07,Customer_114,Kolkata,East,Furniture,Bookshelf,5,651,0.15,2766.75,393.8,UPI,Amit
+ORD0113,2025-01-29,Customer_16,Chennai,South,Electronics,Mouse,6,4696,0.1,25358.4,4418.06,Net Banking,Rahul
+ORD0114,2025-04-16,Customer_108,Bengaluru,South,Furniture,Desk,7,1751,0.2,9805.6,2435.86,UPI,Priya
+ORD0115,2025-04-16,Customer_102,Hyderabad,South,Furniture,Desk,6,4100,0.0,24600.0,4052.64,Cash,Neha
+ORD0116,2025-04-06,Customer_88,Kolkata,East,Office Supplies,Pen Pack,4,1330,0.2,4256.0,672.17,UPI,Priya
+ORD0117,2025-04-21,Customer_109,Hyderabad,South,Electronics,Headphones,8,3170,0.05,24092.0,6964.01,Card,Kiran
+ORD0118,2025-05-17,Customer_101,Kolkata,East,Office Supplies,Printer Paper,5,4085,0.1,18382.5,3077.16,UPI,Rahul
+ORD0119,2025-01-23,Customer_16,Bengaluru,South,Electronics,Monitor,7,2450,0.05,16292.5,2895.43,Card,Kiran
+ORD0120,2025-03-11,Customer_102,Chennai,South,Furniture,Chair,6,1109,0.15,5655.9,1643.68,UPI,Rahul
+ORD0121,2025-01-27,Customer_11,Hyderabad,South,Electronics,Monitor,6,1684,0.15,8588.4,1887.17,Card,Neha
+ORD0122,2025-02-03,Customer_19,Chennai,South,Electronics,Mouse,2,4239,0.2,6782.4,876.6,Card,Amit
+ORD0123,2025-01-02,Customer_83,Kolkata,East,Office Supplies,Printer Paper,4,2938,0.2,9401.6,2093.46,Card,Neha
+ORD0124,2025-04-14,Customer_33,Chennai,South,Furniture,Chair,2,4832,0.2,7731.2,876.76,UPI,Neha
+ORD0125,2025-04-10,Customer_70,Kolkata,East,Electronics,Monitor,8,3458,0.0,27664.0,5264.75,Card,Kiran
+ORD0126,2025-03-21,Customer_26,Hyderabad,South,Electronics,Keyboard,4,1491,0.0,5964.0,580.52,Cash,Kiran
+ORD0127,2025-02-13,Customer_61,Chennai,South,Office Supplies,Printer Paper,2,1348,0.15,2291.6,458.77,Card,Amit
+ORD0128,2025-01-03,Customer_7,Chennai,South,Office Supplies,Printer Paper,2,923,0.2,1476.8,404.74,UPI,Priya
+ORD0129,2025-04-06,Customer_28,Mumbai,West,Electronics,Mouse,1,1317,0.2,1053.6,177.42,Net Banking,Rahul
+ORD0130,2025-05-07,Customer_110,Delhi,North,Office Supplies,Pen Pack,4,1339,0.2,4284.8,516.51,UPI,Amit
+ORD0131,2025-05-27,Customer_28,Mumbai,West,Electronics,Headphones,8,2483,0.1,17877.6,2241.85,Card,Neha
+ORD0132,2025-05-14,Customer_96,Kolkata,East,Office Supplies,Printer Paper,5,660,0.05,3135.0,794.23,Card,Neha
+ORD0133,2025-05-08,Customer_7,Kolkata,East,Office Supplies,Notebook,7,1941,0.1,12228.3,2134.06,Card,Kiran
+ORD0134,2025-03-29,Customer_89,Mumbai,West,Electronics,Monitor,4,1493,0.1,5374.8,1017.12,Cash,Kiran
+ORD0135,2025-05-08,Customer_19,Mumbai,West,Electronics,Mouse,4,552,0.2,1766.4,359.24,Net Banking,Priya
+ORD0136,2025-05-31,Customer_29,Bengaluru,South,Electronics,Mouse,7,1862,0.1,11730.6,3277.29,Net Banking,Kiran
+ORD0137,2025-02-27,Customer_16,Delhi,North,Office Supplies,Pen Pack,6,2625,0.15,13387.5,2653.57,Card,Priya
+ORD0138,2025-01-17,Customer_82,Chennai,South,Furniture,Desk,2,875,0.2,1400.0,241.4,Cash,Rahul
+ORD0139,2025-05-23,Customer_16,Delhi,North,Furniture,Desk,1,2994,0.05,2844.3,532.92,Card,Rahul
+ORD0140,2025-05-30,Customer_96,Hyderabad,South,Office Supplies,Pen Pack,3,3602,0.05,10265.7,2155.36,Card,Amit
+ORD0141,2025-06-19,Customer_4,Delhi,North,Electronics,Headphones,8,327,0.15,2223.6,368.42,Card,Priya
+ORD0142,2025-01-29,Customer_55,Mumbai,West,Electronics,Mouse,4,1985,0.2,6352.0,1790.4,Card,Priya
+ORD0143,2025-01-05,Customer_28,Bengaluru,South,Office Supplies,Pen Pack,5,1768,0.0,8840.0,1095.87,Net Banking,Amit
+ORD0144,2025-01-31,Customer_113,Chennai,South,Office Supplies,Pen Pack,6,998,0.1,5389.2,1425.77,Net Banking,Amit
+ORD0145,2025-06-24,Customer_19,Hyderabad,South,Office Supplies,Pen Pack,1,4368,0.1,3931.2,1006.65,UPI,Kiran
+ORD0146,2025-02-18,Customer_65,Mumbai,West,Office Supplies,Printer Paper,6,2049,0.15,10449.9,2607.72,Net Banking,Priya
+ORD0147,2025-01-10,Customer_90,Bengaluru,South,Furniture,Bookshelf,3,1001,0.1,2702.7,337.22,Card,Kiran
+ORD0148,2025-02-09,Customer_21,Mumbai,West,Electronics,Mouse,6,4547,0.0,27282.0,6888.58,Net Banking,Priya
+ORD0149,2025-05-25,Customer_10,Mumbai,West,Furniture,Bookshelf,6,1760,0.1,9504.0,1036.81,Card,Priya
+ORD0150,2025-03-08,Customer_59,Delhi,North,Office Supplies,Notebook,1,963,0.2,770.4,221.4,Cash,Amit
+ORD0151,2025-01-24,Customer_113,Bengaluru,South,Office Supplies,Printer Paper,6,2462,0.15,12556.2,2427.01,UPI,Amit
+ORD0152,2025-03-22,Customer_118,Bengaluru,South,Electronics,Headphones,8,4211,0.0,33688.0,6834.14,Cash,Priya
+ORD0153,2025-01-26,Customer_72,Kolkata,East,Electronics,Mouse,3,1229,0.2,2949.6,350.76,Card,Kiran
+ORD0154,2025-06-14,Customer_106,Delhi,North,Furniture,Chair,8,3179,0.0,25432.0,5301.91,UPI,Amit
+ORD0155,2025-04-29,Customer_81,Mumbai,West,Office Supplies,Pen Pack,8,3714,0.05,28226.4,7009.05,Card,Rahul
+ORD0156,2025-03-21,Customer_59,Chennai,South,Furniture,Chair,3,3409,0.05,9715.65,2759.23,Net Banking,Kiran
+ORD0157,2025-05-01,Customer_113,Delhi,North,Office Supplies,Pen Pack,3,4811,0.2,11546.4,962.31,Net Banking,Priya
+ORD0158,2025-03-07,Customer_27,Hyderabad,South,Office Supplies,Printer Paper,4,1564,0.1,5630.4,1573.69,Card,Neha
+ORD0159,2025-06-20,Customer_68,Bengaluru,South,Furniture,Desk,2,2625,0.15,4462.5,1141.71,UPI,Rahul
+ORD0160,2025-05-15,Customer_70,Kolkata,East,Furniture,Chair,6,2504,0.1,13521.6,3345.64,Net Banking,Rahul
+ORD0161,2025-06-02,Customer_28,Bengaluru,South,Office Supplies,Pen Pack,8,729,0.1,5248.8,1485.95,Cash,Amit
+ORD0162,2025-05-02,Customer_21,Mumbai,West,Furniture,Desk,7,1086,0.0,7602.0,704.57,Cash,Rahul
+ORD0163,2025-06-13,Customer_118,Delhi,North,Office Supplies,Printer Paper,2,1217,0.1,2190.6,472.67,Cash,Amit
+ORD0164,2025-06-23,Customer_41,Mumbai,West,Electronics,Keyboard,6,1411,0.2,6772.8,786.24,Card,Rahul
+ORD0165,2025-05-18,Customer_86,Delhi,North,Office Supplies,Notebook,7,537,0.05,3571.05,298.57,UPI,Kiran
+ORD0166,2025-01-20,Customer_9,Delhi,North,Electronics,Mouse,6,3249,0.0,19494.0,2303.79,Cash,Rahul
+ORD0167,2025-04-19,Customer_4,Kolkata,East,Office Supplies,Notebook,6,4869,0.1,26292.6,3176.8,Card,Neha
+ORD0168,2025-06-26,Customer_82,Delhi,North,Office Supplies,Notebook,7,4137,0.0,28959.0,5997.17,UPI,Amit
+ORD0169,2025-04-18,Customer_42,Hyderabad,South,Furniture,Chair,5,2554,0.05,12131.5,2501.94,Net Banking,Neha
+ORD0170,2025-02-01,Customer_114,Chennai,South,Furniture,Chair,6,597,0.15,3044.7,367.76,Cash,Rahul
+ORD0171,2025-05-04,Customer_104,Hyderabad,South,Electronics,Keyboard,5,4737,0.0,23685.0,2484.45,UPI,Priya
+ORD0172,2025-04-14,Customer_98,Hyderabad,South,Office Supplies,Pen Pack,1,4265,0.0,4265.0,1135.67,Card,Rahul
+ORD0173,2025-04-12,Customer_11,Mumbai,West,Office Supplies,Notebook,8,2202,0.05,16735.2,1534.64,Cash,Priya
+ORD0174,2025-02-20,Customer_71,Bengaluru,South,Electronics,Monitor,7,982,0.2,5499.2,1223.92,UPI,Priya
+ORD0175,2025-03-29,Customer_23,Hyderabad,South,Furniture,Chair,7,452,0.0,3164.0,479.47,Net Banking,Neha
+ORD0176,2025-06-08,Customer_102,Hyderabad,South,Office Supplies,Pen Pack,3,736,0.15,1876.8,480.09,Cash,Rahul
+ORD0177,2025-06-16,Customer_103,Bengaluru,South,Electronics,Keyboard,1,4089,0.0,4089.0,783.42,UPI,Amit
+ORD0178,2025-01-04,Customer_100,Bengaluru,South,Furniture,Desk,8,4101,0.1,29527.2,5183.94,Card,Neha
+ORD0179,2025-05-11,Customer_58,Delhi,North,Furniture,Desk,8,4904,0.1,35308.8,4167.88,Net Banking,Kiran
+ORD0180,2025-01-12,Customer_86,Delhi,North,Electronics,Headphones,8,3558,0.05,27040.8,4270.88,Card,Kiran
+ORD0181,2025-03-05,Customer_50,Chennai,South,Furniture,Chair,4,2420,0.05,9196.0,2235.97,Cash,Neha
+ORD0182,2025-05-17,Customer_57,Kolkata,East,Office Supplies,Printer Paper,1,579,0.1,521.1,57.18,Cash,Priya
+ORD0183,2025-06-07,Customer_1,Mumbai,West,Furniture,Bookshelf,2,3199,0.0,6398.0,785.0,Card,Priya
+ORD0184,2025-03-10,Customer_31,Hyderabad,South,Furniture,Desk,4,1715,0.1,6174.0,1661.9,UPI,Priya
+ORD0185,2025-05-23,Customer_11,Delhi,North,Furniture,Chair,7,920,0.05,6118.0,1060.53,Net Banking,Kiran
+ORD0186,2025-01-21,Customer_45,Kolkata,East,Electronics,Monitor,7,4487,0.1,28268.1,2598.92,Net Banking,Neha
+ORD0187,2025-02-22,Customer_100,Hyderabad,South,Electronics,Monitor,1,1108,0.2,886.4,146.73,UPI,Kiran
+ORD0188,2025-01-14,Customer_96,Bengaluru,South,Office Supplies,Pen Pack,6,4766,0.15,24306.6,5236.93,UPI,Priya
+ORD0189,2025-05-08,Customer_47,Delhi,North,Furniture,Bookshelf,7,3869,0.0,27083.0,5357.69,UPI,Amit
+ORD0190,2025-03-10,Customer_110,Kolkata,East,Electronics,Headphones,7,1370,0.1,8631.0,2211.75,Card,Priya
+ORD0191,2025-02-19,Customer_107,Bengaluru,South,Furniture,Bookshelf,8,4816,0.2,30822.4,7709.61,Net Banking,Kiran
+ORD0192,2025-06-17,Customer_65,Bengaluru,South,Office Supplies,Notebook,4,1072,0.15,3644.8,1006.34,Card,Priya
+ORD0193,2025-03-01,Customer_14,Kolkata,East,Office Supplies,Printer Paper,2,4051,0.05,7696.9,1219.19,Card,Kiran
+ORD0194,2025-02-08,Customer_56,Delhi,North,Furniture,Desk,6,2014,0.1,10875.6,1489.37,Net Banking,Amit
+ORD0195,2025-02-03,Customer_36,Chennai,South,Electronics,Mouse,1,4160,0.15,3536.0,323.62,Cash,Rahul
+ORD0196,2025-04-28,Customer_70,Chennai,South,Office Supplies,Printer Paper,5,1251,0.05,5942.25,556.19,Card,Neha
+ORD0197,2025-02-03,Customer_39,Bengaluru,South,Electronics,Keyboard,2,1142,0.0,2284.0,682.96,UPI,Rahul
+ORD0198,2025-01-24,Customer_78,Kolkata,East,Office Supplies,Pen Pack,8,1912,0.1,13766.4,3114.98,UPI,Neha
+ORD0199,2025-06-17,Customer_91,Hyderabad,South,Furniture,Chair,6,1421,0.15,7247.1,1489.88,Cash,Neha
+ORD0200,2025-01-15,Customer_116,Mumbai,West,Furniture,Chair,1,1309,0.05,1243.55,229.43,Card,Priya
+ORD0201,2025-04-17,Customer_104,Delhi,North,Furniture,Desk,2,4918,0.0,9836.0,2606.96,Card,Kiran
+ORD0202,2025-04-11,Customer_70,Delhi,North,Office Supplies,Pen Pack,4,1788,0.05,6794.4,1477.24,Card,Neha
+ORD0203,2025-06-06,Customer_69,Delhi,North,Office Supplies,Notebook,4,3793,0.15,12896.2,2496.4,Net Banking,Amit
+ORD0204,2025-03-11,Customer_66,Kolkata,East,Office Supplies,Printer Paper,4,680,0.15,2312.0,516.8,Card,Kiran
+ORD0205,2025-01-05,Customer_49,Mumbai,West,Office Supplies,Pen Pack,1,3311,0.0,3311.0,815.23,Cash,Neha
+ORD0206,2025-05-04,Customer_70,Bengaluru,South,Furniture,Chair,8,3738,0.0,29904.0,2963.47,UPI,Kiran
+ORD0207,2025-06-26,Customer_78,Hyderabad,South,Electronics,Mouse,2,4175,0.1,7515.0,787.08,Net Banking,Priya
+ORD0208,2025-06-08,Customer_90,Kolkata,East,Electronics,Monitor,2,3929,0.0,7858.0,1423.25,Net Banking,Rahul
+ORD0209,2025-01-12,Customer_44,Kolkata,East,Electronics,Mouse,8,2137,0.15,14531.6,2575.26,UPI,Rahul
+ORD0210,2025-06-09,Customer_104,Hyderabad,South,Furniture,Bookshelf,1,3382,0.2,2705.6,410.24,Cash,Neha
+ORD0211,2025-05-26,Customer_39,Bengaluru,South,Electronics,Keyboard,4,954,0.0,3816.0,945.54,Net Banking,Rahul
+ORD0212,2025-01-29,Customer_106,Kolkata,East,Electronics,Monitor,2,2812,0.2,4499.2,1047.73,Cash,Neha
+ORD0213,2025-02-02,Customer_14,Bengaluru,South,Furniture,Desk,4,1605,0.0,6420.0,598.41,UPI,Kiran
+ORD0214,2025-01-09,Customer_7,Hyderabad,South,Furniture,Bookshelf,1,354,0.1,318.6,44.95,UPI,Rahul
+ORD0215,2025-06-20,Customer_12,Bengaluru,South,Office Supplies,Printer Paper,8,419,0.2,2681.6,297.58,Card,Kiran
+ORD0216,2025-05-22,Customer_107,Hyderabad,South,Furniture,Bookshelf,2,3023,0.2,4836.8,1393.49,Card,Amit
+ORD0217,2025-02-02,Customer_90,Hyderabad,South,Furniture,Desk,3,3325,0.1,8977.5,2539.08,Card,Amit
+ORD0218,2025-01-03,Customer_17,Mumbai,West,Furniture,Bookshelf,2,2623,0.0,5246.0,831.77,Cash,Amit
+ORD0219,2025-02-16,Customer_81,Mumbai,West,Furniture,Chair,7,596,0.0,4172.0,691.07,Net Banking,Rahul
+ORD0220,2025-04-22,Customer_55,Delhi,North,Electronics,Monitor,1,1325,0.1,1192.5,338.56,Cash,Amit
+ORD0221,2025-03-27,Customer_98,Hyderabad,South,Electronics,Headphones,2,3620,0.0,7240.0,1161.79,UPI,Kiran
+ORD0222,2025-06-28,Customer_17,Mumbai,West,Office Supplies,Notebook,3,4935,0.15,12584.25,3346.2,Cash,Priya
+ORD0223,2025-05-11,Customer_112,Bengaluru,South,Office Supplies,Printer Paper,6,2262,0.15,11536.2,2840.81,Net Banking,Priya
+ORD0224,2025-06-15,Customer_114,Delhi,North,Furniture,Bookshelf,4,1886,0.1,6789.6,1847.51,Card,Kiran
+ORD0225,2025-04-22,Customer_9,Bengaluru,South,Electronics,Headphones,7,3743,0.0,26201.0,7119.6,Net Banking,Amit
+ORD0226,2025-01-08,Customer_54,Hyderabad,South,Office Supplies,Notebook,3,3607,0.15,9197.85,1202.0,UPI,Neha
+ORD0227,2025-03-20,Customer_26,Mumbai,West,Electronics,Headphones,6,4117,0.1,22231.8,2143.53,Cash,Kiran
+ORD0228,2025-04-18,Customer_94,Hyderabad,South,Furniture,Desk,1,3864,0.05,3670.8,489.9,UPI,Priya
+ORD0229,2025-01-17,Customer_64,Kolkata,East,Furniture,Chair,2,1733,0.05,3292.7,789.09,Cash,Amit
+ORD0230,2025-04-28,Customer_87,Chennai,South,Furniture,Chair,6,2733,0.05,15578.1,1421.42,Card,Priya
+ORD0231,2025-01-17,Customer_108,Hyderabad,South,Furniture,Bookshelf,8,1855,0.15,12614.0,3546.85,UPI,Priya
+ORD0232,2025-02-03,Customer_45,Hyderabad,South,Furniture,Desk,1,4122,0.15,3503.7,530.06,Card,Priya
+ORD0233,2025-03-19,Customer_86,Mumbai,West,Furniture,Chair,8,507,0.1,3650.4,640.54,Card,Rahul
+ORD0234,2025-01-22,Customer_66,Kolkata,East,Furniture,Bookshelf,3,568,0.15,1448.4,422.5,Net Banking,Priya
+ORD0235,2025-06-25,Customer_44,Bengaluru,South,Furniture,Bookshelf,3,120,0.05,342.0,94.98,Net Banking,Neha
+ORD0236,2025-02-10,Customer_66,Kolkata,East,Office Supplies,Printer Paper,2,2562,0.05,4867.8,463.31,Net Banking,Priya
+ORD0237,2025-06-02,Customer_18,Delhi,North,Electronics,Monitor,3,3506,0.05,9992.1,1815.97,Cash,Rahul
+ORD0238,2025-06-20,Customer_116,Kolkata,East,Furniture,Desk,6,4137,0.1,22339.8,5421.19,UPI,Neha
+ORD0239,2025-02-12,Customer_38,Bengaluru,South,Electronics,Headphones,8,4592,0.15,31225.6,6597.41,Card,Neha
+ORD0240,2025-05-08,Customer_54,Chennai,South,Furniture,Chair,4,3853,0.2,12329.6,3260.69,Net Banking,Priya
+ORD0241,2025-01-21,Customer_111,Bengaluru,South,Furniture,Desk,3,4078,0.1,11010.6,1774.8,Card,Neha
+ORD0242,2025-03-15,Customer_115,Mumbai,West,Electronics,Headphones,1,682,0.2,545.6,44.15,Cash,Rahul
+ORD0243,2025-01-07,Customer_112,Kolkata,East,Electronics,Mouse,2,3746,0.2,5993.6,732.36,UPI,Amit
+ORD0244,2025-02-09,Customer_80,Chennai,South,Electronics,Headphones,8,1909,0.15,12981.2,1813.8,Cash,Priya
+ORD0245,2025-06-10,Customer_16,Delhi,North,Office Supplies,Printer Paper,6,3264,0.0,19584.0,2350.9,Net Banking,Priya
+ORD0246,2025-05-19,Customer_95,Mumbai,West,Furniture,Chair,3,2292,0.15,5844.6,1394.28,UPI,Rahul
+ORD0247,2025-04-07,Customer_96,Delhi,North,Furniture,Desk,8,1584,0.2,10137.6,1781.78,UPI,Amit
+ORD0248,2025-04-18,Customer_89,Hyderabad,South,Electronics,Mouse,1,2031,0.05,1929.45,526.01,Net Banking,Rahul
+ORD0249,2025-04-07,Customer_2,Kolkata,East,Furniture,Desk,8,479,0.0,3832.0,1142.57,Net Banking,Neha
+ORD0250,2025-06-16,Customer_80,Kolkata,East,Office Supplies,Notebook,4,763,0.15,2594.2,586.98,Cash,Neha
+ORD0251,2025-06-02,Customer_34,Hyderabad,South,Furniture,Desk,3,723,0.15,1843.65,516.31,Net Banking,Amit
+ORD0252,2025-05-31,Customer_50,Delhi,North,Electronics,Mouse,2,792,0.1,1425.6,354.99,Net Banking,Kiran
+ORD0253,2025-04-06,Customer_92,Hyderabad,South,Office Supplies,Notebook,4,3602,0.15,12246.8,3237.37,Card,Kiran
+ORD0254,2025-02-09,Customer_59,Hyderabad,South,Office Supplies,Notebook,7,178,0.2,996.8,234.41,UPI,Rahul
+ORD0255,2025-06-15,Customer_60,Chennai,South,Furniture,Desk,8,1615,0.2,10336.0,2829.62,Card,Kiran
+ORD0256,2025-01-12,Customer_94,Mumbai,West,Furniture,Bookshelf,1,2522,0.2,2017.6,541.79,UPI,Priya
+ORD0257,2025-05-10,Customer_99,Bengaluru,South,Electronics,Monitor,2,3306,0.1,5950.8,1747.25,Cash,Amit
+ORD0258,2025-06-22,Customer_97,Bengaluru,South,Furniture,Desk,7,2343,0.2,13120.8,1093.59,Net Banking,Priya
+ORD0259,2025-05-20,Customer_23,Delhi,North,Furniture,Desk,2,3197,0.15,5434.9,616.38,Card,Neha
+ORD0260,2025-02-15,Customer_3,Mumbai,West,Furniture,Chair,6,4659,0.1,25158.6,6926.59,Net Banking,Rahul
+ORD0261,2025-04-04,Customer_63,Kolkata,East,Office Supplies,Printer Paper,1,3047,0.2,2437.6,225.33,UPI,Rahul
+ORD0262,2025-03-29,Customer_44,Bengaluru,South,Furniture,Bookshelf,6,4225,0.15,21547.5,3723.81,UPI,Priya
+ORD0263,2025-02-03,Customer_15,Bengaluru,South,Office Supplies,Notebook,1,2909,0.1,2618.1,329.34,UPI,Amit
+ORD0264,2025-06-11,Customer_24,Chennai,South,Electronics,Mouse,8,4224,0.15,28723.2,3525.19,Card,Kiran
+ORD0265,2025-05-06,Customer_111,Bengaluru,South,Electronics,Mouse,1,2215,0.2,1772.0,154.05,Card,Priya
+ORD0266,2025-04-18,Customer_60,Chennai,South,Electronics,Monitor,6,4309,0.1,23268.6,4130.96,UPI,Neha
+ORD0267,2025-05-09,Customer_95,Hyderabad,South,Electronics,Mouse,1,518,0.15,440.3,41.23,Net Banking,Priya
+ORD0268,2025-04-17,Customer_54,Kolkata,East,Furniture,Bookshelf,8,2186,0.0,17488.0,5135.48,Card,Priya
+ORD0269,2025-02-03,Customer_18,Hyderabad,South,Electronics,Mouse,8,355,0.05,2698.0,651.25,Net Banking,Neha
+ORD0270,2025-04-24,Customer_94,Chennai,South,Electronics,Monitor,6,831,0.1,4487.4,689.74,Card,Neha
+ORD0271,2025-05-30,Customer_4,Hyderabad,South,Office Supplies,Pen Pack,5,2670,0.0,13350.0,3922.68,Net Banking,Neha
+ORD0272,2025-01-06,Customer_90,Bengaluru,South,Furniture,Bookshelf,2,4794,0.05,9108.6,1442.39,Cash,Priya
+ORD0273,2025-01-27,Customer_51,Kolkata,East,Electronics,Headphones,5,2533,0.1,11398.5,1265.23,Cash,Priya
+ORD0274,2025-05-13,Customer_23,Kolkata,East,Office Supplies,Pen Pack,8,372,0.05,2827.2,487.87,Net Banking,Priya
+ORD0275,2025-01-01,Customer_5,Chennai,South,Electronics,Monitor,3,2931,0.15,7474.05,1395.09,UPI,Amit
+ORD0276,2025-06-24,Customer_106,Hyderabad,South,Furniture,Desk,4,3036,0.0,12144.0,2912.13,Card,Kiran
+ORD0277,2025-01-20,Customer_67,Bengaluru,South,Electronics,Headphones,2,4384,0.0,8768.0,1225.76,UPI,Kiran
+ORD0278,2025-01-02,Customer_109,Kolkata,East,Electronics,Monitor,1,1234,0.05,1172.3,293.06,Cash,Priya
+ORD0279,2025-03-06,Customer_86,Hyderabad,South,Furniture,Bookshelf,3,2943,0.05,8387.55,2497.62,Card,Amit
+ORD0280,2025-05-03,Customer_107,Hyderabad,South,Furniture,Bookshelf,3,1130,0.1,3051.0,347.24,Net Banking,Priya
+ORD0281,2025-06-23,Customer_5,Delhi,North,Furniture,Desk,1,1435,0.1,1291.5,256.28,Cash,Rahul
+ORD0282,2025-01-28,Customer_7,Kolkata,East,Office Supplies,Printer Paper,2,3553,0.1,6395.4,585.84,Net Banking,Kiran
+ORD0283,2025-06-20,Customer_12,Mumbai,West,Electronics,Keyboard,1,2173,0.2,1738.4,347.0,UPI,Neha
+ORD0284,2025-03-21,Customer_59,Delhi,North,Electronics,Mouse,7,831,0.2,4653.6,379.67,Card,Rahul
+ORD0285,2025-06-14,Customer_53,Mumbai,West,Furniture,Bookshelf,3,581,0.05,1655.85,422.34,Net Banking,Amit
+ORD0286,2025-04-18,Customer_45,Bengaluru,South,Furniture,Desk,1,4345,0.05,4127.75,416.33,UPI,Neha
+ORD0287,2025-03-07,Customer_81,Bengaluru,South,Office Supplies,Printer Paper,8,1727,0.0,13816.0,2363.89,Cash,Neha
+ORD0288,2025-05-29,Customer_29,Chennai,South,Electronics,Mouse,4,1228,0.05,4666.4,997.85,Net Banking,Kiran
+ORD0289,2025-04-18,Customer_71,Delhi,North,Office Supplies,Notebook,6,3403,0.05,19397.1,4509.17,Cash,Rahul
+ORD0290,2025-06-29,Customer_39,Chennai,South,Furniture,Desk,5,1023,0.0,5115.0,882.6,UPI,Neha
+ORD0291,2025-01-19,Customer_113,Bengaluru,South,Furniture,Bookshelf,8,4417,0.15,30035.6,6374.02,Card,Rahul
+ORD0292,2025-03-09,Customer_118,Delhi,North,Office Supplies,Printer Paper,6,2331,0.1,12587.4,1133.27,Net Banking,Rahul
+ORD0293,2025-05-22,Customer_108,Bengaluru,South,Electronics,Headphones,1,818,0.15,695.3,97.13,Cash,Priya
+ORD0294,2025-06-21,Customer_17,Delhi,North,Office Supplies,Pen Pack,1,2855,0.05,2712.25,262.43,UPI,Neha
+ORD0295,2025-04-27,Customer_55,Chennai,South,Furniture,Chair,3,2352,0.05,6703.2,1709.75,UPI,Neha
+ORD0296,2025-02-17,Customer_32,Mumbai,West,Electronics,Mouse,2,2276,0.15,3869.2,857.39,UPI,Rahul
+ORD0297,2025-06-15,Customer_25,Delhi,North,Office Supplies,Notebook,4,3376,0.05,12828.8,3681.16,Cash,Rahul
+ORD0298,2025-03-07,Customer_88,Chennai,South,Electronics,Headphones,4,932,0.05,3541.6,772.86,Cash,Rahul
+ORD0299,2025-04-28,Customer_98,Bengaluru,South,Office Supplies,Printer Paper,3,2833,0.15,7224.15,1664.94,UPI,Amit
+ORD0300,2025-02-13,Customer_65,Chennai,South,Office Supplies,Pen Pack,8,804,0.0,6432.0,580.13,UPI,Kiran
+ORD0301,2025-06-30,Customer_6,Hyderabad,South,Office Supplies,Notebook,3,2551,0.1,6887.7,1332.04,Card,Amit
+ORD0302,2025-02-21,Customer_4,Kolkata,East,Furniture,Chair,4,2503,0.05,9511.4,2608.03,Card,Kiran
+ORD0303,2025-06-09,Customer_54,Chennai,South,Furniture,Bookshelf,4,2499,0.0,9996.0,2495.37,UPI,Rahul
+ORD0304,2025-06-28,Customer_46,Hyderabad,South,Electronics,Headphones,1,948,0.05,900.6,77.36,Cash,Neha
+ORD0305,2025-02-28,Customer_106,Chennai,South,Electronics,Mouse,7,563,0.1,3546.9,362.56,Net Banking,Kiran
+ORD0306,2025-05-20,Customer_65,Hyderabad,South,Furniture,Bookshelf,1,3902,0.0,3902.0,934.9,Cash,Priya
+ORD0307,2025-04-08,Customer_8,Kolkata,East,Electronics,Keyboard,2,3299,0.2,5278.4,731.5,Net Banking,Priya
+ORD0308,2025-06-14,Customer_111,Chennai,South,Furniture,Desk,2,2709,0.0,5418.0,1337.58,Net Banking,Rahul
+ORD0309,2025-04-01,Customer_64,Mumbai,West,Electronics,Monitor,1,728,0.15,618.8,123.57,Cash,Kiran
+ORD0310,2025-01-10,Customer_95,Chennai,South,Furniture,Chair,3,2995,0.15,7637.25,1575.46,Cash,Priya
+ORD0311,2025-03-26,Customer_39,Chennai,South,Office Supplies,Printer Paper,7,1489,0.2,8338.4,2170.05,UPI,Kiran
+ORD0312,2025-04-03,Customer_53,Hyderabad,South,Office Supplies,Printer Paper,4,4499,0.05,17096.2,2478.77,Cash,Rahul
+ORD0313,2025-04-10,Customer_3,Hyderabad,South,Office Supplies,Notebook,6,3669,0.1,19812.6,2059.99,Net Banking,Priya
+ORD0314,2025-03-12,Customer_115,Kolkata,East,Electronics,Keyboard,8,2662,0.0,21296.0,2225.64,UPI,Rahul
+ORD0315,2025-02-15,Customer_22,Chennai,South,Furniture,Bookshelf,3,4886,0.05,13925.1,1654.92,Card,Neha
+ORD0316,2025-03-05,Customer_37,Chennai,South,Office Supplies,Notebook,7,3392,0.05,22556.8,3462.13,Cash,Amit
+ORD0317,2025-03-22,Customer_13,Bengaluru,South,Electronics,Monitor,6,2699,0.0,16194.0,4036.06,UPI,Kiran
+ORD0318,2025-06-17,Customer_119,Kolkata,East,Electronics,Keyboard,2,3935,0.0,7870.0,902.73,UPI,Priya
+ORD0319,2025-04-12,Customer_53,Kolkata,East,Furniture,Bookshelf,7,4421,0.1,27852.3,5179.25,Card,Priya
+ORD0320,2025-05-10,Customer_68,Kolkata,East,Office Supplies,Pen Pack,1,3579,0.1,3221.1,834.23,Cash,Kiran
+ORD0321,2025-04-29,Customer_78,Kolkata,East,Office Supplies,Printer Paper,3,2845,0.1,7681.5,839.91,Cash,Priya
+ORD0322,2025-01-01,Customer_77,Bengaluru,South,Office Supplies,Pen Pack,1,1174,0.05,1115.3,122.15,UPI,Rahul
+ORD0323,2025-02-13,Customer_93,Mumbai,West,Electronics,Headphones,4,4327,0.1,15577.2,4149.65,Cash,Kiran
+ORD0324,2025-05-18,Customer_23,Hyderabad,South,Furniture,Chair,8,3366,0.1,24235.2,6054.34,Net Banking,Rahul
+ORD0325,2025-05-01,Customer_35,Hyderabad,South,Electronics,Headphones,4,1671,0.05,6349.8,1056.29,Net Banking,Neha
+ORD0326,2025-04-24,Customer_6,Delhi,North,Furniture,Bookshelf,8,2926,0.1,21067.2,3288.78,UPI,Rahul
+ORD0327,2025-03-18,Customer_66,Hyderabad,South,Office Supplies,Printer Paper,3,314,0.15,800.7,95.72,Cash,Neha
+ORD0328,2025-02-07,Customer_39,Chennai,South,Furniture,Desk,3,3331,0.0,9993.0,2265.66,Cash,Kiran
+ORD0329,2025-06-04,Customer_61,Mumbai,West,Office Supplies,Notebook,1,1799,0.2,1439.2,209.11,Cash,Priya
+ORD0330,2025-03-21,Customer_89,Hyderabad,South,Office Supplies,Notebook,5,3114,0.2,12456.0,3444.56,Card,Priya
+ORD0331,2025-01-16,Customer_56,Bengaluru,South,Furniture,Chair,8,3423,0.2,21907.2,3544.22,Net Banking,Neha
+ORD0332,2025-02-04,Customer_16,Hyderabad,South,Electronics,Mouse,2,3044,0.05,5783.6,908.1,Cash,Rahul
+ORD0333,2025-05-26,Customer_82,Mumbai,West,Furniture,Bookshelf,6,2192,0.0,13152.0,1577.48,Card,Rahul
+ORD0334,2025-01-27,Customer_67,Hyderabad,South,Electronics,Keyboard,5,1553,0.0,7765.0,1852.15,Cash,Priya
+ORD0335,2025-03-19,Customer_76,Delhi,North,Office Supplies,Notebook,3,2500,0.2,6000.0,695.82,Net Banking,Amit
+ORD0336,2025-03-28,Customer_13,Hyderabad,South,Office Supplies,Printer Paper,1,3069,0.05,2915.55,383.01,Net Banking,Rahul
+ORD0337,2025-03-10,Customer_114,Bengaluru,South,Office Supplies,Pen Pack,3,1402,0.15,3575.1,354.49,UPI,Kiran
+ORD0338,2025-01-06,Customer_80,Mumbai,West,Furniture,Chair,7,527,0.0,3689.0,1059.94,Card,Priya
+ORD0339,2025-06-17,Customer_89,Delhi,North,Electronics,Headphones,8,165,0.05,1254.0,135.31,Cash,Rahul
+ORD0340,2025-04-24,Customer_58,Hyderabad,South,Office Supplies,Pen Pack,4,863,0.1,3106.8,816.25,UPI,Rahul
+ORD0341,2025-03-06,Customer_6,Delhi,North,Electronics,Monitor,5,3673,0.1,16528.5,4283.83,Cash,Amit
+ORD0342,2025-05-02,Customer_114,Hyderabad,South,Office Supplies,Pen Pack,2,2481,0.2,3969.6,1057.63,Cash,Amit
+ORD0343,2025-06-19,Customer_43,Bengaluru,South,Office Supplies,Pen Pack,4,4446,0.0,17784.0,3387.41,Cash,Neha
+ORD0344,2025-02-25,Customer_34,Kolkata,East,Furniture,Chair,3,836,0.15,2131.8,389.69,UPI,Priya
+ORD0345,2025-03-01,Customer_89,Bengaluru,South,Furniture,Chair,7,4297,0.2,24063.2,5407.03,Card,Kiran
+ORD0346,2025-01-16,Customer_44,Bengaluru,South,Electronics,Monitor,4,346,0.0,1384.0,251.55,Cash,Priya
+ORD0347,2025-04-16,Customer_63,Chennai,South,Furniture,Chair,2,3741,0.05,7107.9,1171.18,Net Banking,Kiran
+ORD0348,2025-02-26,Customer_66,Chennai,South,Furniture,Bookshelf,5,2424,0.2,9696.0,1609.27,Cash,Priya
+ORD0349,2025-03-08,Customer_17,Mumbai,West,Electronics,Keyboard,3,4247,0.15,10829.85,1376.74,Card,Priya
+ORD0350,2025-03-02,Customer_15,Hyderabad,South,Electronics,Headphones,6,2490,0.1,13446.0,2470.42,Net Banking,Neha
