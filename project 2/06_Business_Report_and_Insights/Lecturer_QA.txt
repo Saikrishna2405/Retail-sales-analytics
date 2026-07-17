@@ -1,9 +1,0 @@
-Lecturer Questions
-
-1. Why did you choose this dataset?
-2. What cleaning steps were performed?
-3. Why use SQL?
-4. Why use Power BI?
-5. What are the main business insights?
-6. Which KPI is most important?
-7. What recommendations would you give management?

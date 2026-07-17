@@ -1,5 +1,0 @@
-Total Sales = SUM(retail_sales[Sales])
-Total Profit = SUM(retail_sales[Profit])
-Total Orders = COUNT(retail_sales[Order_ID])
-Average Sales = AVERAGE(retail_sales[Sales])
-Profit Margin = DIVIDE([Total Profit],[Total Sales])
